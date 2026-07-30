@@ -37,7 +37,7 @@ function Label({ collapsed, children }: { collapsed: boolean; children: ReactNod
   return (
     <span
       className={clsx(
-        "block overflow-hidden transition-[max-width,opacity] duration-300 ease-in-out",
+        "block overflow-hidden whitespace-nowrap transition-[max-width,opacity] duration-300 ease-in-out",
         collapsed ? "lg:max-w-0 lg:opacity-0" : "max-w-40 opacity-100"
       )}
     >
