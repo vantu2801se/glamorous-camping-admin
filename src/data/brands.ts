@@ -1,0 +1,18 @@
+export const brands: string[] = [
+  "Coleman",
+  "Naturehike",
+  "Snowline",
+  "Barebones",
+  "Topo Designs",
+  "Hydro Flask",
+  "Igloo",
+  "Campingmoon",
+  "Maxsun",
+  "Senterlan",
+  "Thule",
+  "BioLite",
+  "Ryder",
+  "Gothiar",
+  "Sawyer",
+  "Camel",
+];
