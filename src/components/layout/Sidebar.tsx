@@ -67,7 +67,7 @@ export function Sidebar({ open, onClose, collapsed, onToggleCollapse }: SidebarP
         <div
           className={clsx(
             "flex items-center gap-2.5 px-5 py-5",
-            collapsed && "lg:justify-center lg:px-0"
+            collapsed && "lg:justify-center lg:gap-0 lg:px-0"
           )}
         >
           <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-brand-gold-500">
@@ -96,7 +96,7 @@ export function Sidebar({ open, onClose, collapsed, onToggleCollapse }: SidebarP
               className={({ isActive }) =>
                 clsx(
                   "flex items-center gap-3 rounded-xl px-3 py-2.5 text-sm font-medium transition-colors",
-                  collapsed && "lg:justify-center lg:px-0",
+                  collapsed && "lg:justify-center lg:gap-0 lg:px-0",
                   isActive
                     ? "bg-brand-gold-500 text-brand-green-950"
                     : "text-white/70 hover:bg-white/10 hover:text-white"
@@ -113,7 +113,7 @@ export function Sidebar({ open, onClose, collapsed, onToggleCollapse }: SidebarP
           onClick={onToggleCollapse}
           className={clsx(
             "hidden items-center gap-2 overflow-hidden border-t border-white/10 px-5 py-3.5 text-xs font-medium text-white/60 hover:bg-white/10 hover:text-white lg:flex cursor-pointer",
-            collapsed && "lg:justify-center lg:px-0"
+            collapsed && "lg:justify-center lg:gap-0 lg:px-0"
           )}
         >
           <ChevronsLeft
